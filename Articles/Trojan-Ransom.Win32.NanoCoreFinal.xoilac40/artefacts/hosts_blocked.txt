@@ -1,0 +1,12 @@
+127.0.0.1 kaspersky.com
+127.0.0.1 mcafee.com
+127.0.0.1 symantec.com
+127.0.0.1 avast.com
+127.0.0.1 bitdefender.com
+127.0.0.1 eset.com
+127.0.0.1 trendmicro.com
+127.0.0.1 malwarebytes.com
+127.0.0.1 virustotal.com
+127.0.0.1 windowsdefender.com
+127.0.0.1 google.com
+127.0.0.1 www.google.com

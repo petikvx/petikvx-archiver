@@ -1,0 +1,6 @@
+Global\{A1B2C3D4-E5F6-4789-AB0C-1D2E3F4A5B6C}
+Global\WannaCryMutex
+Global\LockBitMutex
+Global\HiddenTearsMutex
+Global\RyukMutex
+Global\REvilMutex

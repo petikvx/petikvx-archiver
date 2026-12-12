@@ -1,0 +1,14 @@
+.txt
+.doc
+.docx
+.pdf
+.xls
+.xlsx
+.jpg
+.png
+.zip
+.rar
+.kdbx
+.wallet
+.pem
+.key
